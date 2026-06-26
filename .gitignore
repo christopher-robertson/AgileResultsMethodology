@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# SQLite databases
+*.db
+*.sqlite
+
+# Editor swap/backup files
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
